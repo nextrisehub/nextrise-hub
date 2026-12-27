@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opportunities | NextRise Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:22px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white;padding:35px 25px;border-radius:16px;margin-bottom:25px}
+.hero h1{font-size:34px;line-height:1.2}
+.section{background:white;padding:24px;border-radius:14px;margin-bottom:22px;box-shadow:0 4px 18px #102b5010}
+h2{color:#087f8c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.item{background:#f8fbfd;padding:20px;border:1px solid #e1eaf1;border-radius:12px}
+.item h3{color:#102b50;margin-top:0}
+.tag{display:inline-block;background:#dff7f1;color:#087f70;padding:5px 10px;border-radius:20px;font-size:12px}
+.note{background:#eef5fb;border-left:4px solid #087f8c;padding:14px;border-radius:6px}
+.btn{display:inline-block;background:#087f8c;color:white;text-decoration:none;padding:11px 15px;border-radius:8px;font-weight:bold}
+footer{text-align:center;padding:25px;color:#63748b}
+</style>
+</head>
+<body>
+<header>
+<strong>NextRise Hub</strong><br>
+<a href="index.html">← Back to Home</a>
+</header>
+
+<main>
+<section class="hero">
+<p>DISCOVER • APPLY • ADVANCE</p>
+<h1>Opportunities Hub</h1>
+<p>Discover opportunities that can help you advance your education, develop your career, gain experience and achieve your goals.</p>
+</section>
+
+<section class="section">
+<h2>Welcome to the Opportunities Hub</h2>
+<p>Finding the right opportunity can open doors to personal, academic and professional growth. This section is designed to help students, graduates, young professionals and aspiring entrepreneurs discover useful opportunities.</p>
+<div class="note"><strong>Important:</strong> Always verify an opportunity on the official organisation's website before submitting personal information or paying any fee.</div>
+</section>
+
+<section class="section">
+<h2>Explore Opportunity Categories</h2>
+<div class="grid">
+
+<article class="item">
+<span class="tag">Category 01</span>
+<h3>Scholarships</h3>
+<p>Discover financial support for undergraduate, postgraduate and other educational programmes.</p>
+<p>Learn how to prepare strong applications, personal statements and supporting documents.</p>
+</article>
+
+<article class="item">
+<span class="tag">Category 02</span>
+<h3>Jobs and Employment</h3>
+<p>Explore employment opportunities, graduate programmes and entry-level roles.</p>
+<p>Develop your CV, interview skills and professional profile.</p>
+</article>
+
+<article class="item">
+<span class="tag">Category 03</span>
+<h3>Internships</h3>
+<p>Find opportunities to gain practical experience, build professional relationships and develop workplace skills.</p>
+</article>
+
+<article class="item">
+<span class="tag">Category 04</span>
+<h3>Competitions</h3>
+<p>Discover academic, innovation, entrepreneurship, writing and other competitions that challenge your abilities.</p>
+</article>
+
+<article class="item">
+<span class="tag">Category 05</span>
+<h3>Fellowships and Training</h3>
+<p>Explore leadership programmes, professional development, mentorship and skill-building opportunities.</p>
+</article>
+
+<article class="item">
+<span class="tag">Category 06</span>
+<h3>Grants and Entrepreneurship</h3>
+<p>Learn about business support, innovation funding, startup programmes and entrepreneurship initiatives.</p>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Prepare Yourself Before Applying</h2>
+<ul>
+<li>Prepare an updated CV or résumé.</li>
+<li>Keep your academic records and certificates organised.</li>
+<li>Develop a professional email address.</li>
+<li>Prepare a clear personal statement where required.</li>
+<li>Read eligibility requirements carefully.</li>
+<li>Submit applications before the official deadline.</li>
+<li>Keep copies of your submitted applications.</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>How to Identify Genuine Opportunities</h2>
+<ol>
+<li>Find the official organisation announcing the opportunity.</li>
+<li>Confirm the eligibility criteria.</li>
+<li>Check the application deadline.</li>
+<li>Verify the official application link.</li>
+<li>Be cautious of suspicious payment requests and promises of guaranteed selection.</li>
+<li>Never share passwords, banking PINs or one-time security codes.</li>
+</ol>
+<div class="note">NextRise Hub aims to share useful opportunities with clear eligibility information, official application sources and deadlines whenever verified information is available.</div>
+</section>
+
+<section class="section">
+<h2>Our Opportunity Updates</h2>
+<p>New opportunities will be added as they are identified and verified. This page is currently a guide and does not yet contain a live opportunity listing.</p>
+<p>Check back for future updates.</p>
+<a class="btn" href="index.html">Return to NextRise Hub</a>
+</section>
+</main>
+
+<footer>NextRise Hub — Learn. Build. Grow.</footer>
+</body>
+</html>
