@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI for Content Creation | NextRise Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:24px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:900px;margin:30px auto;padding:0 18px}
+.hero,.card{background:white;padding:25px;border-radius:14px;margin-bottom:20px;box-shadow:0 4px 18px #102b5010}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white}
+h1{font-size:32px;line-height:1.2}
+h2{color:#087f8c;margin-top:0}
+h3{color:#102b50}
+.tag{display:inline-block;background:#dff7f1;color:#087f70;padding:5px 12px;border-radius:20px;font-size:13px}
+.example{background:#eef5fb;border-left:4px solid #087f8c;padding:14px;margin:14px 0;border-radius:6px}
+button{background:#087f8c;color:white;border:0;padding:12px 18px;border-radius:8px;cursor:pointer;font-weight:bold}
+button:hover{background:#065d67}
+.option{display:block;background:#f0f5fa;padding:12px;margin:9px 0;border-radius:8px;cursor:pointer}
+.option input{margin-right:9px}
+#result{font-weight:bold;margin-top:15px}
+</style>
+</head>
+<body>
+<header>
+<strong>NextRise Hub</strong><br>
+<a href="ai-learning.html">← Back to AI Learning Centre</a>
+</header>
+
+<main>
+<section class="hero">
+<span class="tag">AI Learning • Module 5</span>
+<h1>AI for Content Creation</h1>
+<p>Learn how to use artificial intelligence to create better written, visual and social media content while maintaining your own creativity and originality.</p>
+</section>
+
+<section class="card">
+<h2>Learning Objectives</h2>
+<p>By the end of this lesson, you should be able to:</p>
+<ul>
+<li>Explain AI-assisted content creation.</li>
+<li>Identify different types of content AI can help produce.</li>
+<li>Write useful prompts for content creation.</li>
+<li>Review and improve AI-generated content.</li>
+<li>Understand responsible content creation.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>1. What Is AI Content Creation?</h2>
+<p>AI content creation is the use of artificial intelligence tools to help produce or improve content. Content can include articles, social media posts, captions, images, presentations, video scripts and educational materials.</p>
+<p>AI can help you work faster, but your ideas, judgement and creativity remain important.</p>
+</section>
+
+<section class="card">
+<h2>2. Types of Content AI Can Help Create</h2>
+
+<h3>Written Content</h3>
+<p>Blog posts, articles, emails, reports, essays, captions and product descriptions.</p>
+
+<h3>Visual Content</h3>
+<p>Posters, illustrations, presentation graphics, promotional designs and image concepts.</p>
+
+<h3>Social Media Content</h3>
+<p>Content calendars, short posts, campaign ideas, hashtags and audience engagement ideas.</p>
+
+<h3>Audio and Video Planning</h3>
+<p>Scripts, outlines, narration drafts, interview questions and video concepts.</p>
+
+<div class="example">
+<strong>Example:</strong> A student running an educational Facebook page can use AI to prepare a weekly content calendar and draft learning tips.
+</div>
+</section>
+
+<section class="card">
+<h2>3. Useful AI Tools</h2>
+<ul>
+<li><strong>ChatGPT:</strong> Writing, brainstorming, editing and content planning.</li>
+<li><strong>Canva:</strong> Graphics, presentations and design assistance.</li>
+<li><strong>Google Gemini:</strong> Research support, writing and ideas.</li>
+<li><strong>Adobe Firefly:</strong> AI-assisted image creation and editing.</li>
+</ul>
+<p>Available features and pricing may change. Check each platform before relying on a feature.</p>
+</section>
+
+<section class="card">
+<h2>4. The Importance of Good Prompts</h2>
+<p>A prompt is an instruction or question given to an AI tool. A clear prompt usually produces a more useful result.</p>
+<p>A good content prompt should explain:</p>
+<ol>
+<li><strong>Role:</strong> Who should the AI act as?</li>
+<li><strong>Task:</strong> What should it create?</li>
+<li><strong>Audience:</strong> Who will read or view it?</li>
+<li><strong>Style:</strong> What tone should it use?</li>
+<li><strong>Format:</strong> How should the result be organised?</li>
+</ol>
+<div class="example">
+<strong>Example prompt:</strong><br>
+"Act as an educational content writer. Create a short Facebook post explaining five benefits of learning digital skills. Write for Nigerian university students. Use simple English, a professional tone and a strong closing statement."
+</div>
+</section>
+
+<section class="card">
+<h2>5. Improve AI-Generated Content</h2>
+<p>Do not automatically publish the first response you receive. Follow these steps:</p>
+<ul>
+<li>Read the content carefully.</li>
+<li>Check facts, names, dates and statistics.</li>
+<li>Remove repeated or unnecessary sentences.</li>
+<li>Adjust the language to match your audience.</li>
+<li>Add your own ideas and experience.</li>
+<li>Check permissions and attribution requirements for images and other materials.</li>
+</ul>
+<p>AI can make mistakes. Human review helps protect your credibility.</p>
+</section>
+
+<section class="card">
+<h2>6. Practical Exercise</h2>
+<p>Imagine you manage an educational social media page.</p>
+<p>Use an AI assistant with this prompt:</p>
+<div class="example">
+"Create a seven-day content plan for an educational social media page targeting Nigerian undergraduates. Include one topic per day, a short description and a suggested format. Make the ideas practical, informative and engaging."
+</div>
+<p>Review the plan. Choose one topic and turn it into a complete post using your own judgement.</p>
+</section>
+
+<section class="card">
+<h2>7. Responsible Content Creation</h2>
+<ul>
+<li>Do not present false AI-generated information as fact.</li>
+<li>Respect copyright and intellectual property.</li>
+<li>Do not impersonate people or create deceptive content.</li>
+<li>Protect private information.</li>
+<li>Disclose AI assistance when required by your school, employer or platform.</li>
+<li>Make sure your final content reflects your own standards and values.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>8. Test Your Knowledge</h2>
+<p>Choose the correct answer for each question.</p>
+<form id="quiz">
+<p><strong>1. What is AI content creation?</strong></p>
+<label class="option"><input type="radio" name="q1" value="a"> Using AI to help produce content</label>
+<label class="option"><input type="radio" name="q1" value="b"> Publishing anything without checking it</label>
+<label class="option"><input type="radio" name="q1" value="c"> Avoiding creativity</label>
+
+<p><strong>2. What is a prompt?</strong></p>
+<label class="option"><input type="radio" name="q2" value="a"> A computer virus</label>
+<label class="option"><input type="radio" name="q2" value="b"> An instruction given to an AI tool</label>
+<label class="option"><input type="radio" name="q2" value="c"> A social media account</label>
+
+<p><strong>3. What should you do before publishing AI-generated content?</strong></p>
+<label class="option"><input type="radio" name="q3" value="a"> Check and improve it</label>
+<label class="option"><input type="radio" name="q3" value="b"> Publish without reading</label>
+<label class="option"><input type="radio" name="q3" value="c"> Delete all your own ideas</label>
+
+<p><strong>4. Which is an example of AI-assisted visual content?</strong></p>
+<label class="option"><input type="radio" name="q4" value="a"> A handwritten attendance register</label>
+<label class="option"><input type="radio" name="q4" value="b"> A classroom chair</label>
+<label class="option"><input type="radio" name="q4" value="c"> An AI-assisted promotional graphic</label>
+
+<p><strong>5. Why is responsible content creation important?</strong></p>
+<label class="option"><input type="radio" name="q5" value="a"> To spread information quickly without checking</label>
+<label class="option"><input type="radio" name="q5" value="b"> To protect accuracy, privacy and originality</label>
+<label class="option"><input type="radio" name="q5" value="c"> To copy every available post</label>
+
+<button type="button" onclick="checkQuiz()">Submit Answers</button>
+<button type="reset" onclick="document.getElementById('result').textContent=''">Try Again</button>
+<p id="result"></p>
+</form>
+</section>
+
+<section class="card">
+<h2>Lesson Summary</h2>
+<p>AI can assist with written, visual and social media content. Effective prompts, careful editing and responsible use help you create useful and credible content.</p>
+<a href="ai-learning.html">Return to the AI Learning Centre</a>
+</section>
+</main>
+
+<footer style="text-align:center;padding:25px;color:#63748b">
+NextRise Hub — Learn. Build. Grow.
+</footer>
+
+<script>
+function checkQuiz(){
+const answers={q1:"a",q2:"b",q3:"a",q4:"c",q5:"b"};
+let score=0;
+for(const key in answers){
+const selected=document.querySelector('input[name="'+key+'"]:checked');
+if(selected && selected.value===answers[key])score++;
+}
+document.getElementById("result").textContent=
+"You scored "+score+" out of 5. "+
+(score===5?"Excellent work!":score>=3?"Good effort. Review and try again.":"Keep learning. You can improve!");
+}
+</script>
+</body>
+</html>
