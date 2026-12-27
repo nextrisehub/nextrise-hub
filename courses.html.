@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses | NextRise Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:22px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white;padding:35px 25px;border-radius:16px;margin-bottom:25px}
+.hero h1{font-size:34px;line-height:1.2}
+.section{background:white;padding:24px;border-radius:14px;margin-bottom:22px;box-shadow:0 4px 18px #102b5010}
+h2{color:#087f8c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.course{background:#f8fbfd;padding:20px;border:1px solid #e1eaf1;border-radius:12px;display:flex;flex-direction:column}
+.course h3{color:#102b50}
+.course p{flex:1}
+.tag{display:inline-block;background:#dff7f1;color:#087f70;padding:5px 10px;border-radius:20px;font-size:12px;width:max-content}
+a.btn{display:inline-block;background:#087f8c;color:white;text-decoration:none;padding:11px 15px;border-radius:8px;text-align:center;font-weight:bold}
+a.btn:hover{background:#065d67}
+.note{background:#eef5fb;border-left:4px solid #087f8c;padding:14px;border-radius:6px}
+footer{text-align:center;padding:25px;color:#63748b}
+</style>
+</head>
+<body>
+<header>
+<strong>NextRise Hub</strong><br>
+<a href="index.html">← Back to Home</a>
+</header>
+
+<main>
+<section class="hero">
+<p>LEARN • BUILD • GROW</p>
+<h1>Explore Our Courses</h1>
+<p>Discover practical learning opportunities designed to help you develop useful knowledge, digital skills and professional confidence.</p>
+</section>
+
+<section class="section">
+<h2>Welcome to Our Courses</h2>
+<p>NextRise Hub is building a learning platform for students, beginners, aspiring entrepreneurs and anyone interested in personal and professional development.</p>
+<div class="note"><strong>Learning principle:</strong> Learn a concept, practise it and apply it to a real task.</div>
+</section>
+
+<section class="section">
+<h2>Available Learning Areas</h2>
+<div class="grid">
+
+<article class="course">
+<span class="tag">Available</span>
+<h3>Artificial Intelligence</h3>
+<p>Learn AI fundamentals, AI tools, prompt engineering, business applications and content creation.</p>
+<a class="btn" href="ai-learning.html">Explore AI Lessons</a>
+</article>
+
+<article class="course">
+<span class="tag">Learning area</span>
+<h3>Digital Skills and Productivity</h3>
+<p>Develop useful digital abilities, improve your productivity and learn how to work effectively with digital tools.</p>
+<a class="btn" href="digital-skills.html">Explore Digital Skills</a>
+</article>
+
+<article class="course">
+<span class="tag">Learning area</span>
+<h3>Online Business and Digital Marketing</h3>
+<p>Explore online business ideas, branding, marketing strategies and digital entrepreneurship.</p>
+<a class="btn" href="online-business.html">Explore Business</a>
+</article>
+
+<article class="course">
+<span class="tag">Learning area</span>
+<h3>Web Design and Web Creation</h3>
+<p>Understand website creation, basic web technologies and how to build an online presence.</p>
+<a class="btn" href="web-design.html">Explore Web Design</a>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<h2>How to Learn</h2>
+<ol>
+<li>Choose a learning area.</li>
+<li>Study the lessons in order.</li>
+<li>Complete practical exercises.</li>
+<li>Test your knowledge.</li>
+<li>Apply what you have learned.</li>
+</ol>
+<p>More structured courses and learning materials will be added as the platform develops.</p>
+</section>
+</main>
+
+<footer>NextRise Hub — Learn. Build. Grow.</footer>
+</body>
+</html>
