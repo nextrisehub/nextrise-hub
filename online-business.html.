@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Business and Digital Marketing | NextRise Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:22px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white;padding:35px 25px;border-radius:16px;margin-bottom:25px}
+.hero h1{font-size:34px;line-height:1.2}
+.section{background:white;padding:24px;border-radius:14px;margin-bottom:22px;box-shadow:0 4px 18px #102b5010}
+h2{color:#087f8c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.item{background:#f8fbfd;padding:20px;border:1px solid #e1eaf1;border-radius:12px}
+.item h3{color:#102b50;margin-top:0}
+.tag{display:inline-block;background:#dff7f1;color:#087f70;padding:5px 10px;border-radius:20px;font-size:12px}
+.note{background:#eef5fb;border-left:4px solid #087f8c;padding:14px;border-radius:6px}
+a.btn{display:inline-block;background:#087f8c;color:white;text-decoration:none;padding:11px 15px;border-radius:8px;font-weight:bold}
+footer{text-align:center;padding:25px;color:#63748b}
+</style>
+</head>
+<body>
+<header>
+<strong>NextRise Hub</strong><br>
+<a href="courses.html">← Back to Courses</a>
+</header>
+
+<main>
+<section class="hero">
+<p>IDEAS • STRATEGY • GROWTH</p>
+<h1>Online Business and Digital Marketing</h1>
+<p>Discover how digital platforms can help you develop business ideas, reach customers, promote products and build an online presence.</p>
+</section>
+
+<section class="section">
+<h2>1. Understanding Online Business</h2>
+<p>An online business is a business that uses the internet to sell products, provide services, communicate with customers or generate revenue.</p>
+<p>Examples include online retail stores, digital services, educational platforms, freelance services and digital product businesses.</p>
+<div class="note"><strong>Remember:</strong> An online business still requires planning, customer trust, quality service and consistent effort.</div>
+</section>
+
+<section class="section">
+<h2>2. Online Business Opportunities</h2>
+<div class="grid">
+<article class="item">
+<span class="tag">Opportunity 01</span>
+<h3>E-commerce</h3>
+<p>Selling physical products such as clothing, footwear, accessories and household items through online channels.</p>
+</article>
+<article class="item">
+<span class="tag">Opportunity 02</span>
+<h3>Freelancing</h3>
+<p>Offering services such as writing, graphic design, web development, editing and virtual assistance.</p>
+</article>
+<article class="item">
+<span class="tag">Opportunity 03</span>
+<h3>Digital Products</h3>
+<p>Creating and selling products such as e-books, templates, study materials and online resources.</p>
+</article>
+<article class="item">
+<span class="tag">Opportunity 04</span>
+<h3>Online Education</h3>
+<p>Providing tutorials, training, educational resources and online learning experiences.</p>
+</article>
+<article class="item">
+<span class="tag">Opportunity 05</span>
+<h3>Content Creation</h3>
+<p>Building an audience through educational, entertaining or informative content.</p>
+</article>
+<article class="item">
+<span class="tag">Opportunity 06</span>
+<h3>Digital Services</h3>
+<p>Helping individuals and organisations with social media, marketing, website creation and online support.</p>
+</article>
+</div>
+</section>
+
+<section class="section">
+<h2>3. What Is Digital Marketing?</h2>
+<p>Digital marketing is the promotion of products, services or brands through digital channels.</p>
+<p>Its purpose is to reach relevant audiences, build awareness, attract customers and support business growth.</p>
+<h3>Major Digital Marketing Channels</h3>
+<ul>
+<li><strong>Social media marketing:</strong> Promoting through platforms such as Facebook, Instagram and TikTok.</li>
+<li><strong>Content marketing:</strong> Sharing useful articles, videos, graphics and educational materials.</li>
+<li><strong>Email marketing:</strong> Sending relevant updates and offers to people who have subscribed.</li>
+<li><strong>Search engine optimisation:</strong> Improving website content so people can find it through search engines.</li>
+<li><strong>Paid advertising:</strong> Paying platforms to display promotional messages to selected audiences.</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>4. Building a Simple Business Brand</h2>
+<p>A brand helps customers recognise and understand a business.</p>
+<ol>
+<li>Choose a clear business name.</li>
+<li>Identify the products or services you offer.</li>
+<li>Understand your target customers.</li>
+<li>Develop a consistent visual identity.</li>
+<li>Communicate your value clearly.</li>
+<li>Provide reliable customer service.</li>
+</ol>
+<div class="note"><strong>Practical example:</strong> A student selling phone accessories can create a simple brand, display product pictures, provide clear prices and respond professionally to enquiries.</div>
+</section>
+
+<section class="section">
+<h2>5. How to Start With Limited Resources</h2>
+<ol>
+<li>Identify a problem people need solved.</li>
+<li>Choose a product or service you can realistically provide.</li>
+<li>Research your potential customers and competitors.</li>
+<li>Calculate your costs and possible selling price.</li>
+<li>Start small and test demand.</li>
+<li>Collect feedback and improve your offer.</li>
+</ol>
+<p>You do not need to begin with a large business. Start with a realistic idea and understand the risks before investing money.</p>
+</section>
+
+<section class="section">
+<h2>6. Useful Digital Tools</h2>
+<ul>
+<li><strong>Canva:</strong> Creating marketing graphics and promotional materials.</li>
+<li><strong>ChatGPT:</strong> Generating ideas, drafting captions and planning campaigns.</li>
+<li><strong>Google Sheets:</strong> Organising sales and expenses.</li>
+<li><strong>WhatsApp Business:</strong> Managing customer communication and product catalogues.</li>
+<li><strong>Google Sites:</strong> Creating simple websites.</li>
+</ul>
+<p>Check each service's current features, availability and pricing before using it for business.</p>
+</section>
+
+<section class="section">
+<h2>7. Practical Exercise</h2>
+<p>Imagine you want to start a small online business in your community.</p>
+<p>Answer these questions:</p>
+<ol>
+<li>What product or service will you offer?</li>
+<li>Who are your target customers?</li>
+<li>What problem will your business solve?</li>
+<li>Which digital platform will you use to reach customers?</li>
+<li>How will you build customer trust?</li>
+</ol>
+<p>Write your answers in a notebook and use them to develop a simple business plan.</p>
+</section>
+
+<section class="section">
+<h2>8. Knowledge Check</h2>
+<form id="quiz">
+<p><strong>1. What is an online business?</strong></p>
+<label><input type="radio" name="q1" value="a"> A business that uses the internet to operate or reach customers</label><br>
+<label><input type="radio" name="q1" value="b"> A business without customers</label><br>
+<label><input type="radio" name="q1" value="c"> A business that never needs planning</label>
+
+<p><strong>2. Which is an example of freelancing?</strong></p>
+<label><input type="radio" name="q2" value="a"> Buying a television</label><br>
+<label><input type="radio" name="q2" value="b"> Offering graphic design services to clients</label><br>
+<label><input type="radio" name="q2" value="c"> Watching television</label>
+
+<p><strong>3. What is digital marketing?</strong></p>
+<label><input type="radio" name="q3" value="a"> Printing only paper posters</label><br>
+<label><input type="radio" name="q3" value="b"> Avoiding customers</label><br>
+<label><input type="radio" name="q3" value="c"> Promoting products or services through digital channels</label>
+
+<p><strong>4. Why should a business identify its target customers?</strong></p>
+<label><input type="radio" name="q4" value="a"> To understand who is most likely to need its offer</label><br>
+<label><input type="radio" name="q4" value="b"> To avoid selling anything</label><br>
+<label><input type="radio" name="q4" value="c"> To increase confusion</label>
+
+<p><strong>5. What is a sensible way to start a small business?</strong></p>
+<label><input type="radio" name="q5" value="a"> Borrow a large amount immediately</label><br>
+<label><input type="radio" name="q5" value="b"> Test a realistic idea on a small scale</label><br>
+<label><input type="radio" name="q5" value="c"> Ignore business costs</label><br><br>
+
+<button type="button" class="btn" onclick="checkQuiz()">Submit Answers</button>
+<button type="reset" onclick="document.getElementById('result').textContent=''">Try Again</button>
+<p id="result"></p>
+</form>
+</section>
+
+<section class="section">
+<h2>Lesson Summary</h2>
+<p>Online business creates opportunities to sell products and services through the internet. Digital marketing helps businesses reach customers, build awareness and grow. Good planning, customer understanding and consistent improvement are essential.</p>
+<a class="btn" href="courses.html">Explore More Courses</a>
+</section>
+</main>
+
+<footer>NextRise Hub — Learn. Build. Grow.</footer>
+
+<script>
+function checkQuiz(){
+const answers={q1:"a",q2:"b",q3:"c",q4:"a",q5:"b"};
+let score=0;
+for(const key in answers){
+const selected=document.querySelector('input[name="'+key+'"]:checked');
+if(selected && selected.value===answers[key])score++;
+}
+document.getElementById("result").textContent=
+"You scored "+score+" out of 5. "+
+(score===5?"Excellent work!":score>=3?"Good effort. Review and try again.":"Keep learning and try again.");
+}
+</script>
+</body>
+</html>
