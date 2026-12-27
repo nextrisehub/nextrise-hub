@@ -1,110 +1,107 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Learning | NextRise Hub</title>
+<title>AI Learning Centre | NextRise Hub</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f5f8fc;color:#17243a;line-height:1.7}
-header{background:#10294b;padding:20px 7%;color:white;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-header a{color:white;text-decoration:none;margin-left:12px}
-.hero{background:linear-gradient(135deg,#10294b,#087d91);color:white;text-align:center;padding:65px 8%}
-.hero h1{font-size:42px;margin-bottom:10px}
-main{max-width:1050px;margin:auto;padding:45px 7%}
-.intro{text-align:center;margin-bottom:35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{background:white;padding:24px;border-radius:12px;border:1px solid #e1e9f1;box-shadow:0 4px 14px #10294b10}
-.card h2{font-size:21px;color:#087d91}
-.card a{color:#087d91;font-weight:bold;text-decoration:none}
-.lesson{margin-top:35px;background:#eaf2f8;padding:25px;border-radius:12px}
-footer{background:#091c33;color:white;text-align:center;padding:25px}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:22px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white;padding:35px 25px;border-radius:16px;margin-bottom:25px}
+.hero h1{font-size:34px;line-height:1.2}
+.hero p{max-width:650px}
+.intro,.course{background:white;padding:24px;border-radius:14px;margin-bottom:20px;box-shadow:0 4px 18px #102b5010}
+h2{color:#087f8c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.lesson{background:#f8fbfd;padding:20px;border:1px solid #e1eaf1;border-radius:12px;display:flex;flex-direction:column}
+.lesson h3{color:#102b50;margin:8px 0}
+.number{background:#dff7f1;color:#087f70;padding:5px 11px;border-radius:20px;width:max-content;font-size:13px}
+.lesson p{flex:1}
+.lesson a,.homebtn{display:inline-block;background:#087f8c;color:white;padding:11px 15px;border-radius:8px;text-decoration:none;text-align:center;font-weight:bold}
+.lesson a:hover,.homebtn:hover{background:#065d67}
+.note{background:#eef5fb;padding:15px;border-left:4px solid #087f8c;border-radius:6px}
+footer{text-align:center;padding:25px;color:#63748b}
 </style>
 </head>
 <body>
 <header>
-<strong>NextRise Hub</strong>
-<nav>
-<a href="index.html">Home</a>
-<a href="ai-learning.html">AI Learning</a>
-</nav>
+<strong>NextRise Hub</strong><br>
+<a href="index.html">← Back to Home</a>
 </header>
 
-<div class="hero">
-<h1>AI Learning Centre</h1>
-<p>Understand artificial intelligence. Explore its possibilities. Build practical skills.</p>
-</div>
-
 <main>
-<div class="intro">
+<section class="hero">
+<p>LEARN • PRACTISE • GROW</p>
+<h1>AI Learning Centre</h1>
+<p>Build your understanding of artificial intelligence, learn practical AI skills and discover how to apply AI in education, business and everyday life.</p>
+<a class="homebtn" href="index.html">Explore NextRise Hub</a>
+</section>
+
+<section class="intro">
 <h2>Welcome to AI Learning</h2>
-<p>Learn artificial intelligence from the basics through practical explanations, examples and activities. No advanced technical background is required to begin.</p>
+<p>This learning centre is designed for beginners and students who want to understand AI and use it responsibly. Start with the first lesson and progress through the modules at your own pace.</p>
+<div class="note">
+<strong>Learning path:</strong> Five lessons, practical activities and knowledge checks. Complete each lesson before moving to the next.
 </div>
+</section>
 
-<h2>Our Learning Modules</h2>
+<section class="course">
+<h2>Your Five Learning Modules</h2>
 <div class="grid">
-<div class="card">
-<h2>01. Introduction to AI</h2>
-<p>Discover what artificial intelligence means, how it works and where it is used.</p>
-<a href="#introduction">Explore module →</a>
-</div>
-<div class="card">
-<h2>02. Understanding AI Tools</h2>
-<p>Learn about different AI tools and how they support everyday tasks.</p>
-<a href="#tools">Explore module →</a>
-</div>
-<div class="card">
-<h2>03. Prompt Engineering</h2>
-<p>Learn to communicate clearly with AI through effective instructions.</p>
-<a href="#prompts">Explore module →</a>
-</div>
-<div class="card">
-<h2>04. AI for Business</h2>
-<p>Discover practical ways AI can support entrepreneurship and business activities.</p>
-<a href="#business">Explore module →</a>
-</div>
-<div class="card">
-<h2>05. AI for Content Creation</h2>
-<p>Explore how AI can assist with writing, planning and creative ideas.</p>
-<a href="#content">Explore module →</a>
-</div>
-</div>
 
-<div class="lesson" id="introduction">
-<h2>Module 1: Introduction to Artificial Intelligence</h2>
-<p>Artificial Intelligence (AI) refers to computer systems designed to perform tasks that normally require human intelligence, such as recognising patterns, understanding language, solving problems and generating content.</p>
-<p><strong>Example:</strong> A chatbot that answers questions using natural language is an example of an AI application.</p>
-</div>
+<article class="lesson">
+<span class="number">Module 01</span>
+<h3>Introduction to AI</h3>
+<p>Understand what artificial intelligence means, how it works, its applications, benefits and limitations.</p>
+<a href="introduction-to-ai.html">Start Lesson</a>
+</article>
 
-<div class="lesson" id="tools">
-<h2>Module 2: Understanding AI Tools</h2>
-<p>AI tools are applications that use artificial intelligence to help people perform tasks such as writing, research, learning, image creation and data analysis.</p>
-<p><strong>Activity:</strong> Identify one task you perform regularly and think about how an AI tool could assist you.</p>
-</div>
+<article class="lesson">
+<span class="number">Module 02</span>
+<h3>Understanding AI Tools</h3>
+<p>Discover different AI tools, what they can do and how to choose the right tool for a task.</p>
+<a href="understanding-ai-tools.html">Start Lesson</a>
+</article>
 
-<div class="lesson" id="prompts">
-<h2>Module 3: Prompt Engineering</h2>
-<p>Prompt engineering is the process of writing clear and specific instructions to guide an AI tool towards a useful response.</p>
-<p><strong>Example prompt:</strong> Explain artificial intelligence to a beginner using three everyday examples.</p>
-</div>
+<article class="lesson">
+<span class="number">Module 03</span>
+<h3>Prompt Engineering</h3>
+<p>Learn how to give AI clear instructions and improve the quality of its responses.</p>
+<a href="prompt-engineering.html">Start Lesson</a>
+</article>
 
-<div class="lesson" id="business">
-<h2>Module 4: AI for Business</h2>
-<p>Businesses can use AI to brainstorm ideas, prepare marketing content, organise information and support customer communication.</p>
-<p><strong>Activity:</strong> Write a short description of a business and ask an AI tool to suggest three marketing ideas.</p>
-</div>
+<article class="lesson">
+<span class="number">Module 04</span>
+<h3>AI for Business</h3>
+<p>Explore how businesses can use AI for marketing, customer service, planning and productivity.</p>
+<a href="ai-for-business.html">Start Lesson</a>
+</article>
 
-<div class="lesson" id="content">
-<h2>Module 5: AI for Content Creation</h2>
-<p>AI can assist creators with developing ideas, preparing outlines, drafting articles and planning social media content.</p>
-<p><strong>Activity:</strong> Ask an AI tool to create a seven-day educational content plan for beginners.</p>
+<article class="lesson">
+<span class="number">Module 05</span>
+<h3>AI for Content Creation</h3>
+<p>Learn how to use AI to support writing, graphics, social media and educational content.</p>
+<a href="ai-for-content-creation.html">Start Lesson</a>
+</article>
+
 </div>
+</section>
+
+<section class="intro">
+<h2>Our Learning Approach</h2>
+<ul>
+<li>Simple explanations for beginners.</li>
+<li>Practical examples and exercises.</li>
+<li>Interactive quizzes to test your understanding.</li>
+<li>Responsible and effective use of AI.</li>
+</ul>
+<p>Take your time, practise what you learn and keep improving.</p>
+</section>
 </main>
 
-<footer>
-<p>NextRise Hub — Learn. Build. Grow.</p>
-<p><a href="index.html" style="color:#17c3a5">Return to homepage</a></p>
-</footer>
+<footer>NextRise Hub — Learn. Build. Grow.</footer>
 </body>
 </html>
