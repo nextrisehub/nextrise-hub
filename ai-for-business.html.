@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI for Business | NextRise Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:24px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:900px;margin:30px auto;padding:0 18px}
+.hero,.card{background:white;padding:25px;border-radius:14px;margin-bottom:20px;box-shadow:0 4px 18px #102b5010}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white}
+h1{font-size:32px;line-height:1.2}
+h2{color:#087f8c;margin-top:0}
+h3{color:#102b50}
+.tag{display:inline-block;background:#dff7f1;color:#087f70;padding:5px 12px;border-radius:20px;font-size:13px}
+.example{background:#eef5fb;border-left:4px solid #087f8c;padding:14px;margin:14px 0;border-radius:6px}
+button{background:#087f8c;color:white;border:0;padding:12px 18px;border-radius:8px;cursor:pointer;font-weight:bold}
+button:hover{background:#065d67}
+.option{display:block;background:#f0f5fa;padding:12px;margin:9px 0;border-radius:8px;cursor:pointer}
+.option input{margin-right:9px}
+#result{font-weight:bold;margin-top:15px}
+footer{text-align:center;padding:25px;color:#63748b}
+</style>
+</head>
+<body>
+<header>
+<strong>NextRise Hub</strong><br>
+<a href="ai-learning.html">← Back to AI Learning Centre</a>
+</header>
+
+<main>
+<section class="hero">
+<span class="tag">AI Learning • Module 4</span>
+<h1>AI for Business</h1>
+<p>Discover how artificial intelligence can help businesses save time, understand customers, improve marketing and make better decisions.</p>
+</section>
+
+<section class="card">
+<h2>Learning Objectives</h2>
+<p>By the end of this lesson, you should be able to:</p>
+<ul>
+<li>Explain how AI supports business activities.</li>
+<li>Identify useful AI applications for small businesses.</li>
+<li>Use AI to improve customer service and marketing.</li>
+<li>Recognise the limitations and risks of AI in business.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>1. What Is AI for Business?</h2>
+<p>AI for business means using artificial intelligence tools to perform or improve business tasks. These tasks may include writing advertisements, answering customer questions, analysing information, planning activities and generating ideas.</p>
+<p>AI does not automatically make a business successful. It is a tool that helps people work more effectively.</p>
+</section>
+
+<section class="card">
+<h2>2. Five Ways Businesses Can Use AI</h2>
+
+<h3>Marketing and Advertising</h3>
+<p>AI can help create promotional captions, product descriptions, advertising ideas and social media content.</p>
+
+<div class="example">
+<strong>Example:</strong> A small clothing business can use AI to write an Instagram caption promoting a new collection.
+</div>
+
+<h3>Customer Service</h3>
+<p>AI-powered chat systems can answer common questions, explain products and help customers find information.</p>
+
+<h3>Business Planning</h3>
+<p>AI can help business owners brainstorm business ideas, prepare simple business plans and identify possible challenges.</p>
+
+<h3>Data Analysis</h3>
+<p>AI can help organise sales records, identify patterns and summarise customer feedback.</p>
+
+<h3>Productivity</h3>
+<p>AI can assist with writing emails, preparing reports, organising tasks and creating work schedules.</p>
+</section>
+
+<section class="card">
+<h2>3. Practical AI Tools</h2>
+<ul>
+<li><strong>ChatGPT:</strong> Brainstorming, writing, planning and answering questions.</li>
+<li><strong>Canva:</strong> Designing promotional graphics and business materials, including with AI features.</li>
+<li><strong>Google Gemini:</strong> Research assistance, writing and idea generation.</li>
+<li><strong>Microsoft Copilot:</strong> Assistance with writing, research and productivity tasks.</li>
+</ul>
+<p>Features and free access can vary. Always check the current terms of each service.</p>
+</section>
+
+<section class="card">
+<h2>4. Practical Example: A Small Nigerian Business</h2>
+<p>Imagine you sell footwear online. You want to promote a new collection.</p>
+<div class="example">
+<strong>Try this prompt in an AI assistant:</strong><br>
+"Act as a marketing assistant for a small Nigerian footwear business. Write three short and persuasive social media captions for a new collection of affordable sneakers. Use clear, friendly English and include a call to action. Do not invent prices or discounts."
+</div>
+<p>You can review the results, choose the best caption and edit it to reflect your actual products and prices.</p>
+</section>
+
+<section class="card">
+<h2>5. Important Risks and Limitations</h2>
+<ul>
+<li>AI can produce incorrect or misleading information.</li>
+<li>AI-generated content may sound generic.</li>
+<li>Customer information and private business records must be protected.</li>
+<li>AI should not make important business decisions without human review.</li>
+<li>Some AI features require payment or internet access.</li>
+</ul>
+<p><strong>Remember:</strong> Use AI as an assistant, not as a replacement for good judgement.</p>
+</section>
+
+<section class="card">
+<h2>6. Your Practical Exercise</h2>
+<p>Choose a small business idea. It could be fashion, food, phone accessories, tutoring or digital services.</p>
+<p>Ask an AI assistant to:</p>
+<ol>
+<li>Suggest three ways to attract customers.</li>
+<li>Write one promotional caption.</li>
+<li>Suggest five questions customers might ask.</li>
+<li>Draft helpful answers to those questions.</li>
+</ol>
+<p>Review the output and correct anything inaccurate.</p>
+</section>
+
+<section class="card">
+<h2>7. Test Your Knowledge</h2>
+<p>Choose one answer for each question.</p>
+<form id="quiz">
+<div class="question">
+<p><strong>1. What does AI for business mean?</strong></p>
+<label class="option"><input type="radio" name="q1" value="a"> Replacing every business worker</label>
+<label class="option"><input type="radio" name="q1" value="b"> Using AI to improve business activities</label>
+<label class="option"><input type="radio" name="q1" value="c"> Avoiding all technology</label>
+</div>
+
+<div class="question">
+<p><strong>2. Which task can AI help a small business with?</strong></p>
+<label class="option"><input type="radio" name="q2" value="a"> Writing promotional captions</label>
+<label class="option"><input type="radio" name="q2" value="b"> Guaranteeing profit</label>
+<label class="option"><input type="radio" name="q2" value="c"> Removing every business risk</label>
+</div>
+
+<div class="question">
+<p><strong>3. Why should business owners review AI-generated information?</strong></p>
+<label class="option"><input type="radio" name="q3" value="a"> AI is always correct</label>
+<label class="option"><input type="radio" name="q3" value="b"> AI may produce inaccurate information</label>
+<label class="option"><input type="radio" name="q3" value="c"> AI cannot write sentences</label>
+</div>
+
+<div class="question">
+<p><strong>4. Which is an example of AI supporting customer service?</strong></p>
+<label class="option"><input type="radio" name="q4" value="a"> Answering common customer questions</label>
+<label class="option"><input type="radio" name="q4" value="b"> Hiding product information</label>
+<label class="option"><input type="radio" name="q4" value="c"> Increasing prices without permission</label>
+</div>
+
+<div class="question">
+<p><strong>5. What should you do with private customer information?</strong></p>
+<label class="option"><input type="radio" name="q5" value="a"> Share it with every AI tool</label>
+<label class="option"><input type="radio" name="q5" value="b"> Publish it online</label>
+<label class="option"><input type="radio" name="q5" value="c"> Protect it and follow privacy rules</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Submit Answers</button>
+<button type="reset" onclick="document.getElementById('result').textContent=''">Try Again</button>
+<p id="result"></p>
+</form>
+</section>
+
+<section class="card">
+<h2>Lesson Summary</h2>
+<p>AI can support marketing, customer service, planning, data analysis and productivity. Successful businesses use it carefully, protect customer information and review its output before acting.</p>
+<a href="ai-learning.html">Return to the AI Learning Centre</a>
+</section>
+</main>
+
+<footer>NextRise Hub — Learn. Build. Grow.</footer>
+
+<script>
+function checkQuiz(){
+const answers={q1:"b",q2:"a",q3:"b",q4:"a",q5:"c"};
+let score=0;
+for(let key in answers){
+const selected=document.querySelector('input[name="'+key+'"]:checked');
+if(selected && selected.value===answers[key]) score++;
+}
+const result=document.getElementById("result");
+result.textContent="You scored "+score+" out of 5. "+(score===5?"Excellent work!":score>=3?"Good effort. Review the lesson and try again.":"Keep learning. Review the lesson and try again.");
+}
+</script>
+</body>
+</html>
