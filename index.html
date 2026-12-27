@@ -4,32 +4,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NextRise Hub helps you learn, build and grow through AI, digital skills and opportunities.">
+<meta name="description" content="Learn AI, digital skills, entrepreneurship and discover opportunities at NextRise Hub.">
 <title>NextRise Hub | Learn. Build. Grow.</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f5f8fc;color:#17243a;line-height:1.6}
-header{background:#10294b;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:23px;font-weight:bold;color:#fff}
-nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
-.hero{background:linear-gradient(135deg,#10294b,#126b83);color:white;padding:85px 8%;text-align:center}
-.hero h1{font-size:clamp(34px,6vw,55px);line-height:1.2;margin-bottom:18px}
-.hero p{font-size:18px;max-width:650px;margin:0 auto 28px;color:#e1edf5}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#17243a;background:#f6f9fc;line-height:1.65}
+header{background:#10294b;color:white;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#17c3a5}
+.hero{background:linear-gradient(135deg,#10294b,#087d91);color:white;text-align:center;padding:90px 7%}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.2;margin-bottom:18px}
+.hero p{max-width:680px;margin:0 auto 28px;color:#e1edf5;font-size:18px}
 .btn{display:inline-block;background:#17c3a5;color:#082b3c;padding:13px 24px;border-radius:7px;text-decoration:none;font-weight:bold}
-section{padding:60px 8%}
-.heading{text-align:center;margin-bottom:32px}
-.heading h2{font-size:30px;color:#10294b}
+section{padding:65px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px;color:#10294b;margin-bottom:8px}
 .heading p{color:#64748b}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:white;padding:25px;border-radius:12px;box-shadow:0 4px 18px #10294b10}
-.card h3{color:#126b83;margin-bottom:10px}
-.card a{display:inline-block;margin-top:12px;color:#087d91;font-weight:bold;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:25px;border-radius:12px;box-shadow:0 5px 20px #10294b12;border:1px solid #e6edf4}
+.card h3{color:#087d91;margin-bottom:10px}
+.card a{display:inline-block;margin-top:14px;color:#087d91;font-weight:bold;text-decoration:none}
 .about{background:#eaf2f8;text-align:center}
-.about p{max-width:750px;margin:auto}
-.cta{text-align:center;background:#10294b;color:white}
+.about p{max-width:760px;margin:auto}
+.cta{background:#10294b;color:white;text-align:center}
 .cta h2{font-size:30px;margin-bottom:12px}
-footer{background:#091c33;color:#cbd5e1;text-align:center;padding:28px 10px;font-size:14px}
-@media(max-width:600px){header{justify-content:center}nav{text-align:center}nav a{display:inline-block;margin:5px}}
+footer{background:#091c33;color:#cbd5e1;text-align:center;padding:30px 10px;font-size:14px}
+footer a{color:#17c3a5;text-decoration:none}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center;gap:12px}
+nav a{font-size:13px}
+.hero{padding:65px 6%}
+section{padding:48px 6%}
+}
 </style>
 </head>
 <body>
@@ -44,62 +54,65 @@ footer{background:#091c33;color:#cbd5e1;text-align:center;padding:28px 10px;font
 </header>
 
 <main>
-<div class="hero" id="home">
+<section class="hero" id="home">
 <h1>Learn. Build. Grow.</h1>
-<p>Your gateway to artificial intelligence, digital skills, entrepreneurship and opportunities that help you move forward.</p>
+<p>Discover artificial intelligence, develop digital skills, explore entrepreneurship and find opportunities to move your future forward.</p>
 <a class="btn" href="#learning">Start Learning</a>
-</div>
+</section>
 
-<section id="about" class="about">
+<section class="about" id="about">
 <div class="heading"><h2>Welcome to NextRise Hub</h2></div>
-<p>NextRise Hub is a learning and opportunity platform created to help students, beginners and ambitious individuals develop useful skills, explore technology, build ideas and discover opportunities for personal and professional growth.</p>
+<p>NextRise Hub is a learning and opportunity platform designed to help students, beginners and ambitious individuals gain practical knowledge, develop useful skills, explore technology and grow personally and professionally.</p>
 </section>
 
 <section id="learning">
 <div class="heading">
 <h2>Explore Our Learning Hub</h2>
-<p>Discover knowledge and practical skills for the digital world.</p>
+<p>Build knowledge and practical skills for today's digital world.</p>
 </div>
 <div class="grid">
-<div class="card"><h3>AI Learning</h3><p>Understand artificial intelligence, explore AI tools and learn how to use them effectively.</p><a href="#ai">Explore AI →</a></div>
-<div class="card"><h3>Digital Skills</h3><p>Build practical skills in productivity, technology and digital communication.</p><a href="#skills">Explore Skills →</a></div>
-<div class="card"><h3>Online Business</h3><p>Learn about entrepreneurship, online business and digital marketing.</p><a href="#business">Explore Business →</a></div>
-<div class="card"><h3>Web Design</h3><p>Discover website creation and the foundations of building for the web.</p><a href="#web">Explore Web Design →</a></div>
+<div class="card"><h3>AI Learning</h3><p>Understand artificial intelligence and learn to use AI tools effectively.</p><a href="#ai">Explore AI →</a></div>
+<div class="card"><h3>Digital Skills</h3><p>Develop useful technology, communication and productivity skills.</p><a href="#skills">Explore Skills →</a></div>
+<div class="card"><h3>Online Business</h3><p>Explore entrepreneurship, branding and digital marketing.</p><a href="#business">Explore Business →</a></div>
+<div class="card"><h3>Web Design</h3><p>Discover website creation and the foundations of the web.</p><a href="#web">Explore Web Design →</a></div>
 </div>
 </section>
 
-<section id="ai">
-<div class="heading"><h2>AI Learning Centre</h2><p>Start with the fundamentals and grow your knowledge.</p></div>
+<section id="ai" class="about">
+<div class="heading"><h2>AI Learning Centre</h2><p>Start learning AI step by step.</p></div>
 <div class="grid">
-<div class="card"><h3>Introduction to AI</h3><p>Learn what artificial intelligence means and how it works.</p></div>
-<div class="card"><h3>Understanding AI Tools</h3><p>Discover different AI tools and what they can help you achieve.</p></div>
-<div class="card"><h3>Prompt Engineering</h3><p>Learn how to write better instructions to get useful AI results.</p></div>
-<div class="card"><h3>AI for Business</h3><p>Explore ways AI can support business ideas and everyday work.</p></div>
-<div class="card"><h3>AI for Content Creation</h3><p>Learn how AI can assist with writing, ideas and content planning.</p></div>
+<div class="card"><h3>Introduction to AI</h3><p>Understand what artificial intelligence is.</p></div>
+<div class="card"><h3>Understanding AI Tools</h3><p>Discover tools and what they can help you achieve.</p></div>
+<div class="card"><h3>Prompt Engineering</h3><p>Learn to write clear and effective AI instructions.</p></div>
+<div class="card"><h3>AI for Business</h3><p>Explore how AI can support business activities.</p></div>
+<div class="card"><h3>AI for Content Creation</h3><p>Use AI to support writing and content planning.</p></div>
 </div>
 </section>
 
-<section id="skills" class="about">
-<div class="heading"><h2>Digital Skills & Productivity</h2></div>
-<p>Develop useful digital abilities, improve your productivity and prepare yourself for new opportunities.</p>
+<section id="skills">
+<div class="heading"><h2>Digital Skills & Productivity</h2><p>Prepare yourself for the digital economy.</p></div>
+<div class="grid">
+<div class="card"><h3>Digital Productivity</h3><p>Learn ways to organise tasks and work effectively.</p></div>
+<div class="card"><h3>Communication Skills</h3><p>Improve your digital communication and collaboration.</p></div>
+</div>
 </section>
 
-<section id="business">
+<section id="business" class="about">
 <div class="heading"><h2>Online Business & Digital Marketing</h2></div>
-<p style="text-align:center">Explore business ideas, branding, marketing and the digital economy.</p>
+<p>Explore entrepreneurship, business planning, branding, marketing and ways to build an online presence.</p>
 </section>
 
-<section id="web" class="about">
+<section id="web">
 <div class="heading"><h2>Web Design & Website Creation</h2></div>
-<p>Discover how websites work and learn the foundations of creating your own online presence.</p>
+<p style="text-align:center">Discover how websites work and learn the foundations of creating your own online presence.</p>
 </section>
 
-<section id="opportunities">
-<div class="heading"><h2>Jobs, Scholarships & Opportunities</h2><p>Stay informed and prepare for your next opportunity.</p></div>
+<section id="opportunities" class="about">
+<div class="heading"><h2>Jobs, Scholarships & Opportunities</h2><p>Prepare for your next opportunity.</p></div>
 <div class="grid">
-<div class="card"><h3>Scholarships</h3><p>Discover educational funding opportunities.</p></div>
-<div class="card"><h3>Jobs & Internships</h3><p>Explore career opportunities and work experience.</p></div>
-<div class="card"><h3>Competitions</h3><p>Find competitions and programmes that help you grow.</p></div>
+<div class="card"><h3>Scholarships</h3><p>Explore educational funding opportunities.</p></div>
+<div class="card"><h3>Jobs & Internships</h3><p>Discover career opportunities and work experience.</p></div>
+<div class="card"><h3>Competitions</h3><p>Find programmes that help you develop and grow.</p></div>
 </div>
 </section>
 
