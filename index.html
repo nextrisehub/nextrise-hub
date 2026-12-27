@@ -4,130 +4,119 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Learn AI, digital skills, entrepreneurship and discover opportunities at NextRise Hub.">
+<meta name="description" content="NextRise Hub helps you learn AI, build digital skills and discover opportunities.">
 <title>NextRise Hub | Learn. Build. Grow.</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#17243a;background:#f6f9fc;line-height:1.65}
-header{background:#10294b;color:white;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
-.logo{font-size:23px;font-weight:bold}
-nav{display:flex;gap:18px;flex-wrap:wrap}
+body{font-family:Arial,sans-serif;background:#f5f8fc;color:#243247;line-height:1.7}
+header{background:#092b50;color:white;padding:18px 5%;position:sticky;top:0;z-index:10}
+.logo{font-size:23px;font-weight:bold;color:white}
+nav{display:flex;flex-wrap:wrap;gap:15px;margin-top:12px}
 nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#17c3a5}
-.hero{background:linear-gradient(135deg,#10294b,#087d91);color:white;text-align:center;padding:90px 7%}
-.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.2;margin-bottom:18px}
-.hero p{max-width:680px;margin:0 auto 28px;color:#e1edf5;font-size:18px}
-.btn{display:inline-block;background:#17c3a5;color:#082b3c;padding:13px 24px;border-radius:7px;text-decoration:none;font-weight:bold}
-section{padding:65px 8%}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:30px;color:#10294b;margin-bottom:8px}
-.heading p{color:#64748b}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:white;padding:25px;border-radius:12px;box-shadow:0 5px 20px #10294b12;border:1px solid #e6edf4}
-.card h3{color:#087d91;margin-bottom:10px}
-.card a{display:inline-block;margin-top:14px;color:#087d91;font-weight:bold;text-decoration:none}
-.about{background:#eaf2f8;text-align:center}
-.about p{max-width:760px;margin:auto}
-.cta{background:#10294b;color:white;text-align:center}
-.cta h2{font-size:30px;margin-bottom:12px}
-footer{background:#091c33;color:#cbd5e1;text-align:center;padding:30px 10px;font-size:14px}
-footer a{color:#17c3a5;text-decoration:none}
-@media(max-width:600px){
-header{justify-content:center;text-align:center}
-nav{justify-content:center;gap:12px}
-nav a{font-size:13px}
-.hero{padding:65px 6%}
-section{padding:48px 6%}
-}
+nav a:hover{color:#55d6c2}
+.hero{background:linear-gradient(135deg,#092b50,#087e8b);color:white;text-align:center;padding:75px 20px}
+.hero h1{font-size:36px;margin-bottom:12px}
+.hero p{max-width:650px;margin:0 auto 22px}
+.btn{display:inline-block;background:#10a99b;color:white;padding:12px 22px;border-radius:7px;text-decoration:none;font-weight:bold;margin:5px}
+section{padding:55px 6%;max-width:1200px;margin:auto}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{color:#087e8b;font-size:27px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:23px;border-radius:12px;box-shadow:0 3px 14px #0000000c}
+.card h3{color:#092b50;margin-bottom:9px}
+.card p{margin-bottom:15px}
+.card a{color:#087e8b;font-weight:bold;text-decoration:none}
+.about{background:#eaf3f8;border-radius:12px;padding:30px}
+.cta{text-align:center;background:#092b50;color:white;border-radius:12px;padding:40px 20px}
+footer{background:#061d35;color:white;text-align:center;padding:25px}
+footer a{color:#55d6c2;text-decoration:none}
+@media(max-width:600px){.hero h1{font-size:29px}nav{gap:10px}nav a{font-size:12px}}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">NextRise Hub</div>
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#learning">Learning</a>
-<a href="#opportunities">Opportunities</a>
+<a href="index.html">Home</a>
+<a href="ai-learning.html">AI Learning</a>
+<a href="courses.html">Courses</a>
+<a href="digital-skills.html">Digital Skills</a>
+<a href="online-business.html">Online Business</a>
+<a href="web-design.html">Web Design</a>
+<a href="opportunities.html">Opportunities</a>
 </nav>
 </header>
 
-<main>
-<section class="hero" id="home">
+<div class="hero">
 <h1>Learn. Build. Grow.</h1>
-<p>Discover artificial intelligence, develop digital skills, explore entrepreneurship and find opportunities to move your future forward.</p>
-<a class="btn" href="#learning">Start Learning</a>
-</section>
+<p>Discover artificial intelligence, develop practical digital skills, build your ideas and explore opportunities that can move your future forward.</p>
+<a class="btn" href="ai-learning.html">Start Learning</a>
+<a class="btn" href="opportunities.html">Explore Opportunities</a>
+</div>
 
-<section class="about" id="about">
-<div class="heading"><h2>Welcome to NextRise Hub</h2></div>
-<p>NextRise Hub is a learning and opportunity platform designed to help students, beginners and ambitious individuals gain practical knowledge, develop useful skills, explore technology and grow personally and professionally.</p>
-</section>
-
-<section id="learning">
+<section>
 <div class="heading">
-<h2>Explore Our Learning Hub</h2>
-<p>Build knowledge and practical skills for today's digital world.</p>
+<h2>Welcome to NextRise Hub</h2>
+<p>Your learning and opportunity platform.</p>
+</div>
+<div class="about">
+<p>NextRise Hub is designed to help students, young people and aspiring entrepreneurs gain useful knowledge, develop practical skills and discover opportunities for personal and professional growth.</p>
+</div>
+</section>
+
+<section>
+<div class="heading">
+<h2>Explore Our Learning Sections</h2>
+<p>Choose an area and begin your journey.</p>
 </div>
 <div class="grid">
-<div class="card"><h3>AI Learning</h3><p>Understand artificial intelligence and learn to use AI tools effectively.</p><a href="#ai">Explore AI →</a></div>
-<div class="card"><h3>Digital Skills</h3><p>Develop useful technology, communication and productivity skills.</p><a href="#skills">Explore Skills →</a></div>
-<div class="card"><h3>Online Business</h3><p>Explore entrepreneurship, branding and digital marketing.</p><a href="#business">Explore Business →</a></div>
-<div class="card"><h3>Web Design</h3><p>Discover website creation and the foundations of the web.</p><a href="#web">Explore Web Design →</a></div>
+<div class="card">
+<h3>AI Learning</h3>
+<p>Understand artificial intelligence, explore AI tools and learn prompt engineering.</p>
+<a href="ai-learning.html">Explore AI Learning →</a>
+</div>
+<div class="card">
+<h3>Courses</h3>
+<p>Explore learning topics designed to build your knowledge and abilities.</p>
+<a href="courses.html">Explore Courses →</a>
+</div>
+<div class="card">
+<h3>Digital Skills</h3>
+<p>Develop useful digital skills for education, work and business.</p>
+<a href="digital-skills.html">Learn Digital Skills →</a>
+</div>
+<div class="card">
+<h3>Online Business</h3>
+<p>Learn about entrepreneurship, online business and digital marketing.</p>
+<a href="online-business.html">Explore Online Business →</a>
+</div>
+<div class="card">
+<h3>Web Design</h3>
+<p>Discover website creation and the foundations of web design.</p>
+<a href="web-design.html">Start Web Design →</a>
+</div>
+<div class="card">
+<h3>Opportunities</h3>
+<p>Learn how to find scholarships, internships, jobs and competitions.</p>
+<a href="opportunities.html">Discover Opportunities →</a>
+</div>
 </div>
 </section>
 
-<section id="ai" class="about">
-<div class="heading"><h2>AI Learning Centre</h2><p>Start learning AI step by step.</p></div>
-<div class="grid">
-<div class="card"><h3>Introduction to AI</h3><p>Understand what artificial intelligence is.</p></div>
-<div class="card"><h3>Understanding AI Tools</h3><p>Discover tools and what they can help you achieve.</p></div>
-<div class="card"><h3>Prompt Engineering</h3><p>Learn to write clear and effective AI instructions.</p></div>
-<div class="card"><h3>AI for Business</h3><p>Explore how AI can support business activities.</p></div>
-<div class="card"><h3>AI for Content Creation</h3><p>Use AI to support writing and content planning.</p></div>
+<section>
+<div class="cta">
+<h2>Take the Next Step</h2>
+<p>Every new skill begins with a decision to learn.</p>
+<a class="btn" href="courses.html">Begin Your Journey</a>
 </div>
 </section>
-
-<section id="skills">
-<div class="heading"><h2>Digital Skills & Productivity</h2><p>Prepare yourself for the digital economy.</p></div>
-<div class="grid">
-<div class="card"><h3>Digital Productivity</h3><p>Learn ways to organise tasks and work effectively.</p></div>
-<div class="card"><h3>Communication Skills</h3><p>Improve your digital communication and collaboration.</p></div>
-</div>
-</section>
-
-<section id="business" class="about">
-<div class="heading"><h2>Online Business & Digital Marketing</h2></div>
-<p>Explore entrepreneurship, business planning, branding, marketing and ways to build an online presence.</p>
-</section>
-
-<section id="web">
-<div class="heading"><h2>Web Design & Website Creation</h2></div>
-<p style="text-align:center">Discover how websites work and learn the foundations of creating your own online presence.</p>
-</section>
-
-<section id="opportunities" class="about">
-<div class="heading"><h2>Jobs, Scholarships & Opportunities</h2><p>Prepare for your next opportunity.</p></div>
-<div class="grid">
-<div class="card"><h3>Scholarships</h3><p>Explore educational funding opportunities.</p></div>
-<div class="card"><h3>Jobs & Internships</h3><p>Discover career opportunities and work experience.</p></div>
-<div class="card"><h3>Competitions</h3><p>Find programmes that help you develop and grow.</p></div>
-</div>
-</section>
-
-<section class="cta">
-<h2>Your growth starts here.</h2>
-<p>Learn something useful. Build something meaningful. Grow into your potential.</p>
-<br>
-<a class="btn" href="#learning">Explore NextRise Hub</a>
-</section>
-</main>
 
 <footer>
 <p><strong>NextRise Hub</strong> — Learn. Build. Grow.</p>
-<p>Knowledge opens doors. Keep learning, keep growing.</p>
+<p>Knowledge, skills and opportunities for a better future.</p>
 <p>© 2026 NextRise Hub. All rights reserved.</p>
 </footer>
+
 </body>
 </html>
