@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Skills | NextRise Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:22px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white;padding:35px 25px;border-radius:16px;margin-bottom:25px}
+.hero h1{font-size:34px;line-height:1.2}
+.section{background:white;padding:24px;border-radius:14px;margin-bottom:22px;box-shadow:0 4px 18px #102b5010}
+h2{color:#087f8c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.skill{background:#f8fbfd;padding:20px;border:1px solid #e1eaf1;border-radius:12px}
+.skill h3{color:#102b50;margin-top:0}
+.tag{display:inline-block;background:#dff7f1;color:#087f70;padding:5px 10px;border-radius:20px;font-size:12px}
+.note{background:#eef5fb;border-left:4px solid #087f8c;padding:14px;border-radius:6px}
+a.btn{display:inline-block;background:#087f8c;color:white;text-decoration:none;padding:11px 15px;border-radius:8px;font-weight:bold}
+footer{text-align:center;padding:25px;color:#63748b}
+</style>
+</head>
+<body>
+<header>
+<strong>NextRise Hub</strong><br>
+<a href="courses.html">← Back to Courses</a>
+</header>
+
+<main>
+<section class="hero">
+<p>LEARN • PRACTISE • DEVELOP</p>
+<h1>Digital Skills and Productivity</h1>
+<p>Develop practical digital abilities that can help you study better, work smarter, communicate effectively and explore career opportunities.</p>
+</section>
+
+<section class="section">
+<h2>Why Digital Skills Matter</h2>
+<p>Digital skills are the abilities needed to use digital devices, software and online services effectively. They are increasingly useful in education, business, communication and the workplace.</p>
+<div class="note"><strong>Our goal:</strong> Help beginners develop useful skills through simple explanations, practical exercises and continuous learning.</div>
+</section>
+
+<section class="section">
+<h2>Explore Digital Skill Areas</h2>
+<div class="grid">
+<article class="skill">
+<span class="tag">Skill 01</span>
+<h3>Computer and Smartphone Skills</h3>
+<p>Learn file management, internet browsing, email use, document handling and basic device operations.</p>
+</article>
+
+<article class="skill">
+<span class="tag">Skill 02</span>
+<h3>Microsoft Office and Productivity</h3>
+<p>Understand how to create documents, spreadsheets and presentations using office productivity software.</p>
+</article>
+
+<article class="skill">
+<span class="tag">Skill 03</span>
+<h3>Graphic Design</h3>
+<p>Learn design principles, colour combinations, layouts and the creation of simple promotional graphics.</p>
+</article>
+
+<article class="skill">
+<span class="tag">Skill 04</span>
+<h3>Content Writing</h3>
+<p>Develop your ability to write articles, educational posts, business descriptions and professional messages.</p>
+</article>
+
+<article class="skill">
+<span class="tag">Skill 05</span>
+<h3>Social Media Management</h3>
+<p>Understand content planning, audience engagement, online branding and responsible social media use.</p>
+</article>
+
+<article class="skill">
+<span class="tag">Skill 06</span>
+<h3>Data and Research Skills</h3>
+<p>Learn how to find reliable information, organise data and present useful findings.</p>
+</article>
+
+<article class="skill">
+<span class="tag">Skill 07</span>
+<h3>Cybersecurity Awareness</h3>
+<p>Understand passwords, phishing, online privacy, account protection and safe internet practices.</p>
+</article>
+
+<article class="skill">
+<span class="tag">Skill 08</span>
+<h3>Communication and Collaboration</h3>
+<p>Improve digital communication, teamwork, online meetings and collaborative working skills.</p>
+</article>
+</div>
+</section>
+
+<section class="section">
+<h2>Practical Learning Challenge</h2>
+<p>Try these activities to begin developing your digital skills:</p>
+<ol>
+<li>Create a professional email address if you do not already have one.</li>
+<li>Prepare a one-page document introducing yourself.</li>
+<li>Create a simple presentation about a topic you understand.</li>
+<li>Design a basic educational or business poster.</li>
+<li>Practise identifying suspicious links and messages.</li>
+</ol>
+</section>
+
+<section class="section">
+<h2>Recommended Learning Path</h2>
+<ol>
+<li>Start with basic smartphone and computer operations.</li>
+<li>Learn office and productivity tools.</li>
+<li>Develop writing and communication skills.</li>
+<li>Explore graphic design and social media management.</li>
+<li>Practise cybersecurity and research skills.</li>
+</ol>
+<p>Build one skill at a time. Consistent practice is more valuable than simply collecting certificates.</p>
+<a class="btn" href="courses.html">Explore More Courses</a>
+</section>
+</main>
+
+<footer>NextRise Hub — Learn. Build. Grow.</footer>
+</body>
+</html>
