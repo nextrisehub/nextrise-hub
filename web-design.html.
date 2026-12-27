@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Design and Web Creation | NextRise Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b;line-height:1.7}
+header{background:#102b50;color:white;padding:22px 7%}
+header a{color:#8ce3d1;text-decoration:none}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#102b50,#087f8c);color:white;padding:35px 25px;border-radius:16px;margin-bottom:25px}
+.hero h1{font-size:34px;line-height:1.2}
+.section{background:white;padding:24px;border-radius:14px;margin-bottom:22px;box-shadow:0 4px 18px #102b5010}
+h2{color:#087f8c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.item{background:#f8fbfd;padding:20px;border:1px solid #e1eaf1;border-radius:12px}
+.item h3{color:#102b50;margin-top:0}
+.tag{display:inline-block;background:#dff7f1;color:#087f70;padding:5px 10px;border-radius:20px;font-size:12px}
+.note{background:#eef5fb;border-left:4px solid #087f8c;padding:14px;border-radius:6px}
+pre{background:#102b50;color:#dff7f1;padding:16px;border-radius:9px;overflow-x:auto;font-size:13px}
+button,.btn{display:inline-block;background:#087f8c;color:white;text-decoration:none;border:0;padding:11px 15px;border-radius:8px;font-weight:bold;cursor:pointer}
+footer{text-align:center;padding:25px;color:#63748b}
+</style>
+</head>
+<body>
+<header>
+<strong>NextRise Hub</strong><br>
+<a href="courses.html">← Back to Courses</a>
+</header>
+
+<main>
+<section class="hero">
+<p>DESIGN • CREATE • PUBLISH</p>
+<h1>Web Design and Web Creation</h1>
+<p>Learn the fundamentals of website design, understand how websites work and discover how to create your own online presence.</p>
+</section>
+
+<section class="section">
+<h2>1. What Is Web Design?</h2>
+<p>Web design is the process of planning and creating the appearance, structure and user experience of a website.</p>
+<p>A good website should be attractive, easy to navigate, readable and responsive on different devices.</p>
+<div class="note"><strong>Example:</strong> NextRise Hub is an educational website designed to help visitors discover lessons, digital skills and opportunities.</div>
+</section>
+
+<section class="section">
+<h2>2. The Three Core Web Technologies</h2>
+<div class="grid">
+<article class="item">
+<span class="tag">Technology 01</span>
+<h3>HTML</h3>
+<p>HyperText Markup Language provides the structure and content of a webpage, such as headings, paragraphs, images and links.</p>
+</article>
+<article class="item">
+<span class="tag">Technology 02</span>
+<h3>CSS</h3>
+<p>Cascading Style Sheets control the appearance of a webpage, including colours, fonts, spacing and layout.</p>
+</article>
+<article class="item">
+<span class="tag">Technology 03</span>
+<h3>JavaScript</h3>
+<p>JavaScript adds interactive behaviour, such as quizzes, menus, buttons and dynamic content.</p>
+</article>
+</div>
+</section>
+
+<section class="section">
+<h2>3. How Websites Work</h2>
+<ol>
+<li>A website is made up of files, code and other resources.</li>
+<li>Those files are stored on a web server or hosting platform.</li>
+<li>A visitor enters the website address in a browser.</li>
+<li>The browser requests and displays the website files.</li>
+<li>The visitor interacts with the website using links, forms and other features.</li>
+</ol>
+<p>A domain name is the address people use to access a website. Web hosting provides the infrastructure that makes the website available online.</p>
+</section>
+
+<section class="section">
+<h2>4. Important Elements of a Good Website</h2>
+<ul>
+<li><strong>Clear navigation:</strong> Visitors should easily find important pages.</li>
+<li><strong>Mobile responsiveness:</strong> The website should work well on phones and computers.</li>
+<li><strong>Readable content:</strong> Text should be clear and properly organised.</li>
+<li><strong>Consistent branding:</strong> Colours, fonts and design should feel connected.</li>
+<li><strong>Fast performance:</strong> Pages should load efficiently.</li>
+<li><strong>Accessibility:</strong> People with different abilities should be able to use the website.</li>
+<li><strong>Security:</strong> Sensitive information and administrative access should be protected.</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>5. Tools for Creating Websites</h2>
+<div class="grid">
+<article class="item">
+<h3>GitHub</h3>
+<p>Store website files, manage changes and collaborate on projects.</p>
+<a href="https://github.com/" target="_blank" rel="noopener">Visit GitHub</a>
+</article>
+<article class="item">
+<h3>Netlify</h3>
+<p>Deploy websites and make them accessible online.</p>
+<a href="https://www.netlify.com/" target="_blank" rel="noopener">Visit Netlify</a>
+</article>
+<article class="item">
+<h3>WordPress</h3>
+<p>Create and manage websites using a content management system.</p>
+<a href="https://wordpress.org/" target="_blank" rel="noopener">Visit WordPress</a>
+</article>
+<article class="item">
+<h3>Visual Studio Code</h3>
+<p>Write and edit website code using a code editor.</p>
+<a href="https://code.visualstudio.com/" target="_blank" rel="noopener">Visit VS Code</a>
+</article>
+</div>
+</section>
+
+<section class="section">
+<h2>6. Your First HTML Example</h2>
+<p>This is a simple example of an HTML webpage:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;My First Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+  &lt;p&gt;I am learning web design.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>HTML creates the structure. You can later add CSS to improve its appearance and JavaScript to make it interactive.</p>
+</section>
+
+<section class="section">
+<h2>7. Practical Website Challenge</h2>
+<p>Plan a simple website of your own. Write down:</p>
+<ol>
+<li>Your website name.</li>
+<li>The purpose of the website.</li>
+<li>Your intended audience.</li>
+<li>At least four pages you want to create.</li>
+<li>The colours and style you want to use.</li>
+</ol>
+<div class="note"><strong>Challenge:</strong> Think about how you would create a website for a school, small business, personal portfolio or educational project.</div>
+</section>
+
+<section class="section">
+<h2>8. Test Your Knowledge</h2>
+<form id="quiz">
+<p><strong>1. What is the main purpose of HTML?</strong></p>
+<label><input type="radio" name="q1" value="a"> To provide webpage structure</label><br>
+<label><input type="radio" name="q1" value="b"> To manage electricity</label><br>
+<label><input type="radio" name="q1" value="c"> To host a website</label>
+
+<p><strong>2. Which technology controls webpage styling?</strong></p>
+<label><input type="radio" name="q2" value="a"> HTML</label><br>
+<label><input type="radio" name="q2" value="b"> CSS</label><br>
+<label><input type="radio" name="q2" value="c"> Email</label>
+
+<p><strong>3. What does JavaScript commonly add to a website?</strong></p>
+<label><input type="radio" name="q3" value="a"> A domain name</label><br>
+<label><input type="radio" name="q3" value="b"> Electricity</label><br>
+<label><input type="radio" name="q3" value="c"> Interactive behaviour</label>
+
+<p><strong>4. What is web hosting?</strong></p>
+<label><input type="radio" name="q4" value="a"> Designing a logo</label><br>
+<label><input type="radio" name="q4" value="b"> Providing infrastructure for website files</label><br>
+<label><input type="radio" name="q4" value="c"> Writing a social media caption</label>
+
+<p><strong>5. Why is mobile responsiveness important?</strong></p>
+<label><input type="radio" name="q5" value="a"> It helps a website work on different screen sizes</label><br>
+<label><input type="radio" name="q5" value="b"> It removes all website content</label><br>
+<label><input type="radio" name="q5" value="c"> It prevents people from visiting</label><br><br>
+
+<button type="button" onclick="checkQuiz()">Submit Answers</button>
+<button type="reset" onclick="document.getElementById('result').textContent=''">Try Again</button>
+<p id="result"></p>
+</form>
+</section>
+
+<section class="section">
+<h2>Lesson Summary</h2>
+<p>Web design combines structure, styling and interactivity. HTML, CSS and JavaScript are core technologies used to create websites. Good websites should be useful, secure, accessible and responsive.</p>
+<a class="btn" href="courses.html">Explore More Courses</a>
+</section>
+</main>
+
+<footer>NextRise Hub — Learn. Build. Grow.</footer>
+
+<script>
+function checkQuiz(){
+const answers={q1:"a",q2:"b",q3:"c",q4:"b",q5:"a"};
+let score=0;
+for(const key in answers){
+const selected=document.querySelector('input[name="'+key+'"]:checked');
+if(selected && selected.value===answers[key])score++;
+}
+document.getElementById("result").textContent=
+"You scored "+score+" out of 5. "+
+(score===5?"Excellent work!":score>=3?"Good effort. Review and try again.":"Keep learning and try again.");
+}
+</script>
+</body>
+</html>
