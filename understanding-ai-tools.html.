@@ -47,6 +47,24 @@ footer{background:#091c33;color:white;text-align:center;padding:25px}
 <p>In this lesson, you will explore different categories of AI tools, understand their uses and learn how to choose the right tool for a task.</p>
 </article>
 
+<section style="background:#eef5fa;padding:20px;border-radius:12px;margin:25px 0;">
+<h2>Watch the Video Lesson</h2>
+<p>Learn how to get started with AI tools such as ChatGPT, Gemini and NotebookLM.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;">
+<iframe
+src="https://www.youtube.com/embed/hhzF5GYFAEg"
+title="AI from Scratch for Beginners"
+style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+allowfullscreen>
+</iframe>
+</div>
+
+<p style="margin-top:12px;">
+Video source: <a href="https://www.youtube.com/watch?v=hhzF5GYFAEg" target="_blank">Watch on YouTube</a>.
+</p>
+</section>
+
 <article class="objective">
 <h2>Learning Objectives</h2>
 <p>By the end of this lesson, you should be able to:</p>
